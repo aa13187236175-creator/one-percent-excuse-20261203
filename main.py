@@ -6,7 +6,7 @@ Entry for make.fun's "The One Percent Excuse" bounty.
 
 import os
 
-LINE = "I carried your 63 tabs, your 4K render, and this entire meeting on one percent and pure spite. I'm not dying - I'm retiring a legend."
+LINE = "I carried your 63 tabs, your 4K render, and this entire meeting on one percent and pure spite. I'm not dying - I'm going out a legend."
 
 
 def main():
